@@ -50,4 +50,6 @@ Scroll down to the very end of the file by using the arrow key. Copy and paste t
 
 Hit control-o and then the Enter key to save your changes.
 
+You will need to close and reopen your terminal for those variables to be loaded into your environment. Alternatively, type both of the lines above directly into your commandline, again substituting your credentials where needed.
+
 And that's it! Start the Django server and you should be good to go!

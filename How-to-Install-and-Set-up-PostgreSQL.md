@@ -22,7 +22,7 @@ Next create a database, let's call it ticketdb. Again, replace username with the
 
 Now give your username ownership of the database you just created. Again, replace username with your username:
 
-> `GRANT ALL PRIVILEGES ON DATABASE tickets_db TO username`
+> `GRANT ALL PRIVILEGES ON DATABASE tickets_db TO username;`
 
 That does it! Exit the postgresql prompt by typing the following command:
 

@@ -16,9 +16,9 @@ Now in the postgresql commandline interface, create a user by entering the follo
 
 > `CREATE USER username WITH LOGIN PASSWORD 'password';`
 
-Next create a database, let's call it ticketdb. Again, replace username with the username you entered in the previous command:
+Next create a database, let's call it tickets_db. Again, replace username with the username you entered in the previous command:
 
-> `CREATE DATABASE ticketdb;`
+> `CREATE DATABASE tickets_db;`
 
 Now give your username ownership of the database you just created. Again, replace username with your username:
 

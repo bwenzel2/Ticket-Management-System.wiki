@@ -1,6 +1,6 @@
 ### 1. Install and Set Up PostgreSQL
 
-[https://www.postgresql.org/download/](Download PostgreSQL) and install it.
+[Download PostgreSQL](https://www.postgresql.org/download/) and install it.
 
 In your terminal, type the following command:
 

@@ -26,3 +26,8 @@ This is a problem that'll probably come up if you try to run the current reposit
 2. `python manage.py migrate --fake-initial`
 
 After that, you should be set! 
+
+### Deleting Tickets
+1. `python manage.py shell`
+1. `from TicketMaster.models import Ticket`
+1. `Ticket.objects.filter(id=<Ticket ID number>).delete()`
